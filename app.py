@@ -14,7 +14,7 @@ from PIL import Image, ImageOps
 # CONFIGURACIÓN GENERAL
 # =========================================================
 
-SE CANCELA st.set_page_config(
+ERROR st.set_page_config(
     page_title="Valeria & Hector | 08.01.2027",
     page_icon="🌿",
     layout="wide",
