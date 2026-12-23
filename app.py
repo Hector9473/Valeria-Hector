@@ -30,7 +30,7 @@ NOVIOS = "Valeria & Hector"
 FECHA = "08 · 01 · 2027"
 FECHA_COMPLETA = "08 de enero de 2027"
 HORA = "04:00 PM"
-HORA_LLEGADA = "03:50 PM"
+HORA_LLEGADA = "03:40 PM"
 
 # Colores/prendas sugeridas para el código de vestuario
 VESTUARIO_MUJER = "Verde Oliva, Verde Claro"
@@ -41,7 +41,7 @@ DIRECCION = "Calle 23 A Norte #14-74"
 CIUDAD = "Armenia, Quindío"
 
 # Datos de la recepción (solo la ven los invitados de INVITADOS_RECEPCION)
-HORA_RECEPCION = "06:00 PM"
+HORA_RECEPCION = "05:00 PM"
 LUGAR_RECEPCION = "Simon Simon Campestre"
 DIRECCION_RECEPCION = "Km 3 Via Armenia Circasia - Frente al retorno de Colillas"
 CIUDAD_RECEPCION = "Circasia, Quindío"
